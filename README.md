@@ -2,10 +2,9 @@
 # About :
 ```cpp
 CONST Keorn = {
-  backend: ["Go"],
-  frontend: ["HTML", "Javascript", "CSS"],
+  backend: ["C++", "Java", "Python", "Javascript"],
   database: ["Postgresql", "mySQL"],
-  architecture: ["microservices", "development-issue", "design system pattern"],
+  architecture: ["microservices", "design system pattern"],
   challenge: "Doing everything i want, i need and i can."
 }
 ```
