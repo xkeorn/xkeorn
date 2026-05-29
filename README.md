@@ -1,8 +1,8 @@
 #### 
 # About :
-> who knows?
 ```cpp
 CONST Keorn = {
+  name : "Kevin Mattieu",
   architecture: ["microservices"],
   challenge: "Doing everything i want, i need and i can."
 }
