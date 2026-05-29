@@ -3,9 +3,7 @@
 > who knows?
 ```cpp
 CONST Keorn = {
-  backend: ["C++", "Java", "Python", "Javascript"],
-  database: ["Postgresql", "mySQL"],
-  architecture: ["microservices", "design system pattern"],
+  architecture: ["microservices"],
   challenge: "Doing everything i want, i need and i can."
 }
 ```
