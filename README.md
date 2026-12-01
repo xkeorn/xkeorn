@@ -2,9 +2,10 @@
 # About :
 ```cpp
 CONST Keorn = {
-  name : "Kevin Mattieu",
+  name : "Kevin Mattieu Sanjaya",
   architecture: ["microservices"],
-  challenge: "Doing everything i want, i need and i can."
+  speciality: C++, Python, SQL, Arduino, Python
+  challenge: "big dreams comes with big move"
 }
 ```
 ![GitHub Stats](https://streak-stats.demolab.com?user=xkeorn&theme=dark&hide_border=true)
